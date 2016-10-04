@@ -11,5 +11,5 @@ Podeu trobar informació sobre PortaFIB a:
 <hr/>
 
 <center>
-![Logo](https://raw.githubusercontent.com/GovernIB/portafib/binaris/projectinfo_Attachments/portafib_prog_lliure_v2.png)
+![Logo](https://github.com/GovernIB/maven/raw/binaris/portafib/projectinfo_Attachments/portafib_prog_lliure_v2.png)
 </center>
