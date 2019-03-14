@@ -8,6 +8,7 @@ Podeu trobar informació sobre PortaFIB a:
 * [Manuals](https://github.com/GovernIB/portafib/tree/portafib-1.1/doc)
 * [Codi Font de la Branca Actual: portafib-1.1](https://github.com/GovernIB/portafib/tree/portafib-1.1)
 * [[Màquines Virtuals]]
+* [[Captures de pantalla]]
 <hr/>
 
 <center>
