@@ -8,7 +8,3 @@ Podeu trobar informació sobre PortaFIB a:
 * [[Màquines Virtuals]]
 * [[Captures de pantalla]]
 <hr/>
-
-<center>
-![Logo](https://github.com/GovernIB/maven/raw/binaris/portafib/projectinfo_Attachments/icon.jpg)
-</center>
